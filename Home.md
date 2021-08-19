@@ -1,1 +1,3 @@
 Welcome to the 2021-game-development-course wiki!
+
+During this year course we will be going over intermediate game design concepts using Godot 3.x and Blender. You will also learn basic work flow techniques using github's versioning system, issue tracker, and projects tool. All assets created in this repository should be considered released under a permissive Creatives Commons license and can be used (with attribution) in any project.   
