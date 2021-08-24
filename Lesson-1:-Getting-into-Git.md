@@ -98,7 +98,7 @@ git push
 ```
 At this point git may request you change a few global settings on your machine and then run through the process again. Read the dialog carefully and do as it says. This will ensure your changes make it to your repo.
 
-When successful you can go back to github. If all when well you should see a dialog that informs you of the changes you made in the game_setup branch and that you can create a pull request to merge it. Follow along with the dialog and merge it into main. If there is an option to "delete branch" go ahead and confirm its deletion. Once merged and deleted go back to the terminal one last time and type 
+When successful you can go back to github. If all went well you should see a dialog that informs you of the changes you made in the game_setup branch and that you can create a pull request to merge it. Follow along with the dialogs and merge the changes into main. If there is an option to "delete branch" go ahead and confirm its deletion. Once merged and deleted go back to the terminal one last time and type 
 
 ```
 git checkout main
