@@ -85,7 +85,7 @@ Once all the changes are made save the project and go back to the terminal that 
 
 ## Your first commit
 
-Now that you've made some changes lets get them up to your github project.
+Now that you've made some changes lets get them "pushed" to your github project.
 
 In the terminal type the following:
 
