@@ -68,6 +68,8 @@ Go to the "Code" tab within your project and click the "Code" button. Select "SS
 
 `git clone git@github.com:bflanagin/Project_Rebirth.git` but with your username and repository. Hit enter to clone the repository to your computer.
 
+> Hint: Most commands from this point forward will assume you are in the directory that was just created on your local machine. After the git command is done use `cd <name of your repository>` to be sure the next steps complete successfully. 
+
 #### Branches
 
 Branches are used to create "safezones" for developers to work on their project without fear of breaking the main repository. We will use branches to break down the issues we create into actionable items, and then use pull requests to merge them into the project once we are done with the changes. 
