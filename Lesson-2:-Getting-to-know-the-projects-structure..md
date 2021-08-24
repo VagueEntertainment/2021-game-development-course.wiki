@@ -78,10 +78,11 @@ Directory structure:
 Each directory is designed to organize one aspect of the project. At first this may seem convoluted, but once your files start to number in the 100s or even 1000s a strict organizational structure will keep you project from becoming an unruly mess. Lets go over each Folder and what they are for.
 
 ### Top Level
-This directory is the starting point for your project. It should only ever contain items that are needed by Godot to properly launch the project and when it comes time to play the game the needed files to export. 
+This directory is the starting point for your project. It should only ever contain items that are needed by Godot to properly launch and export the project. 
 
 ### Assets
-This directory stores the "RAW" files for your project. 
+This directory stores the "RAW" files for your project. Below this directory you will find:
+
 * **Models**: Created in blender and the exports generated from those models will be stored here. The Textures sub folder will be used to store the images needed for your blender files. 
 > Note: We will go over the proper way to export models from blender into your project at a later date. However, you can learn a lot about the process by looking at the provided rock.blend file found in the project.
 
@@ -92,7 +93,7 @@ This directory stores the "RAW" files for your project.
 ### Backend
 This folder is for any Scenes or scripts that aid in the creation of the game and minimize the amount of "spaghetti" code that tends to crop up in large game projects.
 
-- **Mistro**: This scene and its script will help orchestrate a good number of tasks in your game. 
+- **Mistro**: This scene and its script will help orchestrate a good number of tasks in your game. Currently it only contains the functions applied to physics, but other functions will follow as the project grows. Consider using Mistro sparingly as too many "global" functions can be just as bad as having the same function in every scene. 
 
 > Note: Later in the lessons we will add other Backend scripts that help with multiplayer and other networking tasks.
 
