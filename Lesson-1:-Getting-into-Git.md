@@ -105,12 +105,12 @@ git checkout main
 git pull
 
 ```
-Move on to the next To Do in your project. Follow the steps as closely as you can for each issue.
 
 I will check in on your fork to make sure things are going as expected. If there is an issue let me know by submitting an issue here on the main repository or contacting me through whatever means are available to you.  
 
 
+## BUT WAIT!
 
-
+Sometimes the project you are forking from has an update that will help you in your tasks. (I plan to do this through out the year) When you have completed your tasks go to your github project page and click the button titled "Fetch Upstream" and confirm the fetch and merge. Once it is complete go to your project via the terminal and issue the command `git pull` it will update all the files that have changed without touching the files you have changed. Pretty cool huh?
 
 
