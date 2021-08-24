@@ -58,7 +58,7 @@ Once you have created all your notes you can continue on to the next step.
 
 Before we change the notes into issues lets make a note titled "Game Setup" as every project should start with setting up Godot. 
 
-Once you have created the note click the three dots to the right of the text and select "convert to issue." A dialog box will appear that will allow you to add more information about the task. In general you will want to fill out the body section with as much information as you need to finish the task for Game Setup add "Change Godot's project settings to match the project" . Then click "Convert to Issue" in the dialog box. You will see your Issues tab change to represent the number of issues you have pending and the item in the "To do" column will change to reflect the change from a note to an Issue. Now drag and drop the issue to "In Progress". 
+Once you have created the note click the three dots to the right of the text and select "convert to issue." A dialog box will appear that will allow you to add more information about the task. In general you will want to fill out the body section with as much information as you need to finish the task. For Game Setup add "Change Godot's project settings to match the project" . Then click "Convert to Issue" in the dialog box. You will see your Issues tab change to represent the number of issues you have pending and the item in the "To do" column will change to reflect the change from a note to an Issue. Now drag and drop the issue to "In Progress". 
 
 > Note the number that is given to the issue, this number will be needed when you are dealing with commits later on in the lesson.
 
